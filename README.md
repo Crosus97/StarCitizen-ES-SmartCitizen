@@ -2,7 +2,7 @@
 
 Traducción al español de Star Citizen con las **mejoras de Smart Citizen** integradas: estadísticas de naves, componentes, armas y misiles en sus descripciones, recompensas de misiones (XP, planos), datos de fabricación y más.
 
-- **Versión del juego:** Alpha 4.10 (LIVE)
+- **Versión del juego:** Alpha 5.0 (LIVE)
 - **Archivo:** [`live/global.ini`](live/global.ini)
 
 > ⚙️ **Sistema semiautomático, no gestionado.**
@@ -42,7 +42,7 @@ La URL no cambia nunca: el launcher descarga la versión más reciente cada vez 
 ## Créditos
 
 - **Traducción:** [Thord82/Star_citizen_ES](https://github.com/Thord82/Star_citizen_ES) (rama `propuestas_thord`). Todo el mérito de la traducción es suyo.
-- **Mejoras:** generadas con Smart Citizen (v2.4.0) de Osiris DevWorks.
+- **Mejoras:** generadas con Smart Citizen (v4.0.0) de Osiris DevWorks.
 - **Recopilación y automatización:** Crosus97.
 - Los textos que aún no están traducidos aparecen en inglés.
 
